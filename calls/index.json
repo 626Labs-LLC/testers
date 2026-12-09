@@ -3,39 +3,49 @@
   "calls": {
     "code-wrap": {
       "title": "Code-Wrap",
-      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/1"
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/1",
+      "discordThread": "https://discord.com/channels/1522751947130798130/1580088071649632356"
     },
     "sanduhr": {
       "title": "Sanduhr für Claude",
-      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/2"
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/2",
+      "discordThread": "https://discord.com/channels/1522751947130798130/1580088305763221554"
     },
     "mod-launcher": {
       "title": "626 Mod Launcher",
-      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/3"
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/3",
+      "discordThread": "https://discord.com/channels/1522751947130798130/1580088072916303882"
     },
     "rtclickpng": {
       "title": "Right Click PNG",
-      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/4"
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/4",
+      "discordThread": "https://discord.com/channels/1522751947130798130/1580088307784749096"
     },
     "snapsnip": {
       "title": "SnapSnip",
-      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/5"
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/5",
+      "discordThread": "https://discord.com/channels/1522751947130798130/1580088074002636912"
     },
     "rbx15-shirt-pants": {
       "title": "RBX15 Classic Shirt and Pants Maker",
-      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/6"
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/6",
+      "discordThread": "https://discord.com/channels/1522751947130798130/1580088188318388244"
     },
     "celestia-3": {
       "title": "Celestia 3",
-      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/7"
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/7",
+      "discordThread": "https://discord.com/channels/1522751947130798130/1580088409760735434"
     },
     "wsyatm": {
       "title": "We See You At The Movies",
-      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/8"
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/8",
+      "discordThread": "https://discord.com/channels/1522751947130798130/1580088190356947066"
     },
     "plugin-canaries": {
       "title": "Vibe plugin canaries",
-      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/9"
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/9",
+      "discordThread": "https://discord.com/channels/1522751947130798130/1580088192311365754"
     }
-  }
+  },
+  "discordForum": "https://discord.com/channels/1522751947130798130/1580079838478213130"
 }
