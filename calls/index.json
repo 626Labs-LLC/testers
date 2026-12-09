@@ -1,0 +1,41 @@
+{
+  "startHere": "https://github.com/626Labs-LLC/testers/issues/10",
+  "calls": {
+    "code-wrap": {
+      "title": "Code-Wrap",
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/1"
+    },
+    "sanduhr": {
+      "title": "Sanduhr für Claude",
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/2"
+    },
+    "mod-launcher": {
+      "title": "626 Mod Launcher",
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/3"
+    },
+    "rtclickpng": {
+      "title": "Right Click PNG",
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/4"
+    },
+    "snapsnip": {
+      "title": "SnapSnip",
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/5"
+    },
+    "rbx15-shirt-pants": {
+      "title": "RBX15 Classic Shirt and Pants Maker",
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/6"
+    },
+    "celestia-3": {
+      "title": "Celestia 3",
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/7"
+    },
+    "wsyatm": {
+      "title": "We See You At The Movies",
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/8"
+    },
+    "plugin-canaries": {
+      "title": "Vibe plugin canaries",
+      "githubIssue": "https://github.com/626Labs-LLC/testers/issues/9"
+    }
+  }
+}
