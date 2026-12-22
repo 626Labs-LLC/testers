@@ -5,7 +5,7 @@
 ## How to get it
 Free on the Microsoft Store: https://apps.microsoft.com/detail/9N53V6RRJK95
 
-The GitHub build (Setup.exe, which also carries the Nexus integration) is at https://github.com/estevanhernandez-stack-ed/626-mod-launcher/releases/latest. Windows will show a SmartScreen warning on that one. Testing the Store build is fine.
+The GitHub build (Setup.exe, which also carries the Nexus integration) is at https://github.com/estevanhernandez-stack-ed/626-mod-launcher/releases/latest. Since 0.32 that build is signed by 626Labs LLC. If Windows asks before it runs, check that the publisher reads 626Labs LLC. Testing the Store build is fine.
 
 ## Smoke checklist
 1. Install or open it.
