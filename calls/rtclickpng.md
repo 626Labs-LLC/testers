@@ -2,12 +2,12 @@
 
 Right Click PNG adds Convert to PNG and Copy as PNG to the File Explorer right-click menu, so a .webp, .avif or .heic stops needing an online converter. Everything is decoded locally with no network calls.
 
-Version 0.1.3.0 is on its way to the Store. On current Windows 11 the app's entry starts inside the menu's **App extensions** submenu, and 0.1.3.0 tells you so: a *Show in main menu…* item at the bottom of the Right Click to PNG submenu opens the Windows page where one switch moves the app into the main menu. It has passed hand checks on one machine, a 4K screen on a Windows Insider build. This call is for every setup that isn't that one.
+Version 0.1.3.0 is on the Store. On current Windows 11 the app's entry starts inside the menu's **App extensions** submenu, and 0.1.3.0 tells you so: a *Show in main menu…* item at the bottom of the Right Click to PNG submenu opens the Windows page where one switch moves the app into the main menu. It has passed hand checks on one machine, a 4K screen on a Windows Insider build. This call is for every setup that isn't that one.
 
 ## How to get it
 Free on the Microsoft Store: https://apps.microsoft.com/detail/9PKKLK6R5WFL
 
-Windows 11 x64 (build 22621 or newer). Check the version under Settings in the app: until the Store update lands you'll have 0.1.2, which has no reminder yet, so steps 3 and 4 below apply from 0.1.3.0.
+Windows 11 x64 (build 22621 or newer). Check the version under Settings in the app. If it says 0.1.2, update it from the Microsoft Store first: steps 3 and 4 below need 0.1.3.0.
 
 ## Smoke checklist
 1. Right-click a .webp, .avif or .heic file and find Right Click to PNG. Note where it showed up: the main menu, under App extensions, or only under "Show more options".
